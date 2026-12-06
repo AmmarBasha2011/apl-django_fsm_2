@@ -1,0 +1,94 @@
+{
+ "lib": "django_fsm_2",
+ "top": "django_fsm",
+ "roots": [
+  "django_fsm"
+ ],
+ "title": "مكتبة django_fsm_2 — مكتبة django_fsm للغة APL للغة APL",
+ "funcs": 52,
+ "consts": 2,
+ "mods": [
+  "django_fsm",
+  "django_fsm.management.commands.graph_transitions"
+ ],
+ "dropped_syntax": [],
+ "dropped_unresolved": [],
+ "names_preserved": 46,
+ "names_added": 8,
+ "names_published_name_taken": [],
+ "func_items": {
+  "دجانجو_فسم_FSM_فيلد": "django_fsm.FSMField",
+  "دجانجو_فسم_FSM_فيلد_ديسكريبتور": "django_fsm.FSMFieldDescriptor",
+  "دجانجو_فسم_FSM_فيلد_ميكسين": "django_fsm.FSMFieldMixin",
+  "دجانجو_فسم_FSM_فيلد_ميكسين_تشانج_حالة": "django_fsm.FSMFieldMixin.change_state",
+  "دجانجو_فسم_FSM_فيلد_ميكسين_جلب_حالة": "django_fsm.FSMFieldMixin.get_state",
+  "دجانجو_فسم_FSM_فيلد_ميكسين_جلب_كل_ترانسيتيونس": "django_fsm.FSMFieldMixin.get_all_transitions",
+  "دجانجو_فسم_FSM_فيلد_ميكسين_ديكونستروكت": "django_fsm.FSMFieldMixin.deconstruct",
+  "دجانجو_فسم_FSM_فيلد_ميكسين_ضبط_بروكسي": "django_fsm.FSMFieldMixin.set_proxy",
+  "دجانجو_فسم_FSM_فيلد_ميكسين_ضبط_حالة": "django_fsm.FSMFieldMixin.set_state",
+  "دجانجو_فسم_FSM_فيلد_ميكسين_كونتريبوت_إلى_كلاس": "django_fsm.FSMFieldMixin.contribute_to_class",
+  "دجانجو_فسم_FSM_مفتاح_فيلد": "django_fsm.FSMKeyField",
+  "دجانجو_فسم_FSM_مفتاح_فيلد_جلب_حالة": "django_fsm.FSMKeyField.get_state",
+  "دجانجو_فسم_FSM_مفتاح_فيلد_ضبط_حالة": "django_fsm.FSMKeyField.set_state",
+  "دجانجو_فسم_FSM_موديل_ميكسين": "django_fsm.FSMModelMixin",
+  "دجانجو_فسم_FSM_موديل_ميكسين_ريفريش_فروم_دب": "django_fsm.FSMModelMixin.refresh_from_db",
+  "دجانجو_فسم_FSM_ميتا": "django_fsm.FSMMeta",
+  "دجانجو_فسم_FSM_ميتا_أضف_ترانسيتيون": "django_fsm.FSMMeta.add_transition",
+  "دجانجو_فسم_FSM_ميتا_استثناء_حالة": "django_fsm.FSMMeta.exception_state",
+  "دجانجو_فسم_FSM_ميتا_التالي_حالة": "django_fsm.FSMMeta.next_state",
+  "دجانجو_فسم_FSM_ميتا_جلب_ترانسيتيون": "django_fsm.FSMMeta.get_transition",
+  "دجانجو_فسم_FSM_ميتا_كونديتيونس_ميت": "django_fsm.FSMMeta.conditions_met",
+  "دجانجو_فسم_FSM_ميتا_يملك_ترانسيتيون": "django_fsm.FSMMeta.has_transition",
+  "دجانجو_فسم_FSM_ميتا_يملك_ترانسيتيون_بيرم": "django_fsm.FSMMeta.has_transition_perm",
+  "دجانجو_فسم_FSM_ينتيجير_فيلد": "django_fsm.FSMIntegerField",
+  "دجانجو_فسم_GET_STATE": "django_fsm.GET_STATE",
+  "دجانجو_فسم_GET_STATE_جلب_حالة": "django_fsm.GET_STATE.get_state",
+  "دجانجو_فسم_ترانسيتيون": "django_fsm.Transition",
+  "دجانجو_فسم_ترانسيتيون_2": "django_fsm.transition",
+  "دجانجو_ترانسيتيون_نوت_الويد": "django_fsm.TransitionNotAllowed",
+  "دجانجو_فسم_ترانسيتيون_يملك_بيرم": "django_fsm.Transition.has_perm",
+  "دجانجو_فسم_جلب_افيلابل_FIELD_ترانسيتيونس": "django_fsm.get_available_FIELD_transitions",
+  "دجانجو_فسم_جلب_افيلابل_وسير_FIELD_ترانسيتيونس": "django_fsm.get_available_user_FIELD_transitions",
+  "دجانجو_فسم_جلب_كل_FIELD_ترانسيتيونس": "django_fsm.get_all_FIELD_transitions",
+  "دجانجو_فسم_حالة": "django_fsm.State",
+  "دجانجو_فسم_حالة_جلب_حالة": "django_fsm.State.get_state",
+  "دجانجو_فسم_ريتورن_VALUE": "django_fsm.RETURN_VALUE",
+  "دجانجو_فسم_ريتورن_VALUE_جلب_حالة": "django_fsm.RETURN_VALUE.get_state",
+  "دجانجو_فسم_كان_بروسيد": "django_fsm.can_proceed",
+  "دجانجو_كونكورينت_ترانسيتيون": "django_fsm.ConcurrentTransition",
+  "دجانجو_فسم_كونكورينت_ترانسيتيون_ميكسين": "django_fsm.ConcurrentTransitionMixin",
+  "دجانجو_فسم_كونكورينت_ترانسيتيون_ميكسين_ريفريش_فروم_دب": "django_fsm.ConcurrentTransitionMixin.refresh_from_db",
+  "دجانجو_فسم_كونكورينت_ترانسيتيون_ميكسين_ساف": "django_fsm.ConcurrentTransitionMixin.save",
+  "دجانجو_ماناجيمينت_كوماندس_جراف_ترانسيتيونس_جينيرات_دوت": "django_fsm.management.commands.graph_transitions.generate_dot",
+  "دجانجو_ماناجيمينت_كوماندس_جراف_ترانسيتيونس_كل_فسم_فيلدس_بيانات": "django_fsm.management.commands.graph_transitions.all_fsm_fields_data",
+  "دجانجو_فسم_ماناجيمينت_كوماندس_جراف_ترانسيتيونس_كوماند": "django_fsm.management.commands.graph_transitions.Command",
+  "دجانجو_فسم_ماناجيمينت_كوماندس_جراف_ترانسيتيونس_كوماند_أضف_ارجومينتس": "django_fsm.management.commands.graph_transitions.Command.add_arguments",
+  "دجانجو_فسم_ماناجيمينت_كوماندس_جراف_ترانسيتيونس_كوماند_هاندل": "django_fsm.management.commands.graph_transitions.Command.handle",
+  "دجانجو_ماناجيمينت_كوماندس_جراف_ترانسيتيونس_نود_اسم": "django_fsm.management.commands.graph_transitions.node_name",
+  "دجانجو_ماناجيمينت_كوماندس_جراف_ترانسيتيونس_نود_لابيل": "django_fsm.management.commands.graph_transitions.node_label",
+  "دجانجو_ماناجيمينت_كوماندس_جراف_ترانسيتيونس_واحد_فسم_فيلدس_بيانات": "django_fsm.management.commands.graph_transitions.one_fsm_fields_data",
+  "دجانجو_فسم_يملك_ترانسيتيون_بيرم": "django_fsm.has_transition_perm",
+  "دجانجو_ينفاليد_نتيجة_حالة": "django_fsm.InvalidResultState"
+ },
+ "const_items": {
+  "دجانجو_فسم_ANY_OTHER_STATE": "django_fsm.ANY_OTHER_STATE",
+  "دجانجو_فسم_ANY_STATE": "django_fsm.ANY_STATE"
+ },
+ "environment": {
+  "python": "3.10.12",
+  "packages": {
+   "django_fsm": {
+    "distributions": null,
+    "paths": 54
+   }
+  }
+ },
+ "path_delta_by_root": {
+  "django_fsm": {
+   "added": 8,
+   "removed": 16
+  }
+ },
+ "words_before": 62,
+ "words_after": 54
+}
