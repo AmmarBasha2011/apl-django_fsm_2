@@ -1,20 +1,20 @@
 {
-  "name": "django_fsm_2",
-  "package": "django-fsm-2",
-  "version": "1.0.0",
-  "title": "مكتبة django_fsm_2 — مكتبة django_fsm للغة APL للغة APL",
-  "description": "مكتبة django_fsm للغة APL. كلمات عربية للغة APL تلف حزمة django_fsm.",
-  "entry": "django_fsm_2_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "django-fsm-2"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "django_fsm_2"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-django_fsm_2"
+ "name": "django_fsm_2",
+ "package": "django-fsm-2",
+ "version": "1.0.0",
+ "title": "مكتبة django_fsm_2 للغة APL",
+ "description": "مكتبة django_fsm للغة APL. كلمات عربية للغة APL تلف حزمة django_fsm.",
+ "entry": "django_fsm_2_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "django-fsm-2"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "django_fsm_2"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-django_fsm_2"
 }
